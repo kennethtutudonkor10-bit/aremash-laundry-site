@@ -1,0 +1,18 @@
+name = "aremash-laundry-site-v16"
+main = "src/worker.js"
+compatibility_date = "2024-01-01"
+compatibility_flags = ["nodejs_compat"]
+
+# Serve static assets from the root folder
+[assets]
+directory = "./"
+binding = "ASSETS"
+
+# Environment variables — ADD YOUR REAL VALUES in Cloudflare Dashboard
+# Workers & Pages → aremash-laundry-site-v16 → Settings → Variables and Secrets
+# DO NOT put real keys here — add them in the dashboard instead
+#
+# Required variables to add in dashboard:
+#   PAYSTACK_SECRET_KEY   = sk_live_xxxx  (from Paystack dashboard)
+#   SUPABASE_URL          = https://jysprabkzxqetxwbnzys.supabase.co
+#   SUPABASE_SERVICE_KEY  = eyJxxx...     (service_role key from Supabase)
