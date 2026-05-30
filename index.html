@@ -143,7 +143,7 @@
     }
     .ops-hub-grid {
       display: grid;
-      grid-template-columns: repeat(3, 1fr);
+      grid-template-columns: repeat(2, 1fr);
       gap: 20px;
     }
     @media (max-width: 768px) {
@@ -337,28 +337,13 @@
       section.innerHTML = `
         <div class="ops-hub-inner">
           <div class="ops-hub-badge">Aremash Operations Hub</div>
-          <h2 class="ops-hub-title">Three Portals.<br><span>One Empire.</span></h2>
-          <p class="ops-hub-sub">Every part of the Aremash ecosystem in one place — from customer bookings to rider dispatching to backend operations.</p>
+          <h2 class="ops-hub-title">Two Portals.<br><span>One Empire.</span></h2>
+          <p class="ops-hub-sub">Every part of the Aremash ecosystem in one place — from backend operations to rider dispatching.</p>
 
           <div class="ops-hub-grid">
 
-            <!-- Card 1: Customer Site -->
-            <div class="ops-hub-card ops-card-site" onclick="window.open('https://aremash-laundry-site-v14.chariskidscoders.workers.dev/', '_blank')">
-              <div class="ops-card-sheen"></div>
-              <div class="ops-card-icon">🛍️</div>
-              <span class="ops-card-tag">Customer Portal</span>
-              <h3 class="ops-card-title">Laundry Site v14</h3>
-              <p class="ops-card-desc">The public-facing booking and subscription site where customers schedule pickups, subscribe to plans, and pay via Paystack MoMo.</p>
-              <ul class="ops-card-features">
-                <li>Book pickup & subscription plans</li>
-                <li>Paystack MoMo / Card payments</li>
-                <li>Full price list & calculator</li>
-              </ul>
-              <a href="https://aremash-laundry-site-v14.chariskidscoders.workers.dev/" target="_blank" class="ops-card-btn">Open Customer Site</a>
-            </div>
-
             <!-- Card 2: Admin Dashboard -->
-            <div class="ops-hub-card ops-card-admin" onclick="window.open('https://aremash-laundry-site-v12.chariskidscoders.workers.dev/', '_blank')">
+            <div class="ops-hub-card ops-card-admin" onclick="window.open('https://aremash-operation-terminal.aremashtech.workers.dev/', '_blank')">
               <div class="ops-card-sheen"></div>
               <div class="ops-card-icon">📊</div>
               <span class="ops-card-tag">Operations</span>
@@ -369,11 +354,11 @@
                 <li>Revenue & analytics dashboard</li>
                 <li>Customer database view</li>
               </ul>
-              <a href="https://aremash-laundry-site-v12.chariskidscoders.workers.dev/" target="_blank" class="ops-card-btn">Open Ops Terminal</a>
+              <a href="https://aremash-operation-terminal.aremashtech.workers.dev/" target="_blank" class="ops-card-btn">Open Ops Terminal</a>
             </div>
 
             <!-- Card 3: Rider App -->
-            <div class="ops-hub-card ops-card-rider" onclick="window.open('https://aremash-riders-terminal.chariskidscoders.workers.dev/', '_blank')">
+            <div class="ops-hub-card ops-card-rider" onclick="window.open('https://aremash-riders-terminal.aremashtech.workers.dev/', '_blank')">
               <div class="ops-card-sheen"></div>
               <div class="ops-card-icon">🛵</div>
               <span class="ops-card-tag">Rider App</span>
@@ -384,7 +369,7 @@
                 <li>Delivery status updates</li>
                 <li>Mobile-optimized interface</li>
               </ul>
-              <a href="https://aremash-riders-terminal.chariskidscoders.workers.dev/" target="_blank" class="ops-card-btn">Open Rider App</a>
+              <a href="https://aremash-riders-terminal.aremashtech.workers.dev/" target="_blank" class="ops-card-btn">Open Rider App</a>
             </div>
 
           </div>
