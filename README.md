@@ -1,4 +1,54 @@
-# Aremash Laundry Site v16 — Cloudflare Worker + Supabase
+# Aremash Laundry : Enterprise Platform
+
+The public site has been refactored from a single landing page into a
+state-driven, enterprise-grade web application built on the original stack:
+**Semantic HTML5, utility-first Tailwind CSS, and robust vanilla JavaScript.**
+No framework and no build step are required.
+
+## Front-end architecture
+
+| File | Role |
+|------|------|
+| `index.html` | Semantic HTML5 shell, sticky glassmorphism navigation, and the four view mount points. Tailwind is configured inline with the exact Aremash palette. |
+| `app.js` | The vanilla state controller. A single lifecycle state machine toggles cleanly between the Marketing, Authentication, Customer Dashboard, and Admin Console views. |
+| `images/` | Site imagery referenced by the platform (self-contained, relative paths). |
+| `index.legacy-react.html` | The previous React build, preserved as a backup. |
+
+### Portals (state-driven views)
+
+1. **Global Navigation Bar** : sticky, high-density glassmorphism. Renders a
+   Guest state (Home, Pricing, About Us, Sign In) or an Authenticated state
+   (Dashboard, Schedule Pickup, notification bell, profile avatar dropdown).
+   A slide-out drawer covers small viewports.
+2. **Authentication View** : centered split-screen card with tabbed Sign In /
+   Create Account, floating-label inputs, an SVG password visibility toggle,
+   Remember Me, Forgot Password, Google and Facebook placeholders, and inline
+   validation.
+3. **Customer Dashboard** : subscription summary, available tokens, a live
+   five-phase order state machine (Order Confirmed, Courier Dispatched,
+   In-Facility Processing, Out for Delivery, Completed Delivery), and an
+   order history table with invoice download links.
+4. **Admin Console** : operations metrics grid and a live processing queue
+   manager whose dropdowns advance each order across the lifecycle.
+
+### Design tokens
+
+- Aremash Blue `#2B6CB0` : structural headers, primary CTAs, active states.
+- Aremash Teal `#319795` : notifications, sub-badges, eco-fleet statuses.
+- Aremash Gold `#D69E2E` : Elite plans and VIP components only.
+- Base canvas `#FAFCFD` with true-black text on white cards.
+
+Icons are inline professional SVGs (no emojis). Tailwind is loaded via the
+Play CDN so the site runs with no compilation step; swap in a compiled build
+for high-traffic production if a CDN dependency is not desired.
+
+### Demo credentials
+
+`customer@aremash.com` / `password123` (pre-filled on the sign-in form).
+
+---
+
+# Aremash Laundry Site v16 : Cloudflare Worker + Supabase (backend)
 
 ## What's New in v16
 - Full Cloudflare Worker with API routes (no longer static-only)
